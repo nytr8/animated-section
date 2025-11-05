@@ -1,0 +1,73 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#headeing {
+    background-color: black;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    gap: 10px;
+    padding: 10px;
+    width: 80%;
+
+}
+
+#box1 {
+
+    background: url(https://i.pinimg.com/736x/fb/b1/4b/fbb14b7c55287f8377e84414891f86fe.jpg);
+
+}
+
+#box2 {
+    background: url(https://i.pinimg.com/736x/da/c9/8f/dac98f228fc9ac5f9ed19ab12bae6125.jpg);
+
+}
+
+#box3 {
+    background: url(https://i.pinimg.com/736x/b1/7b/bb/b17bbb504bc44ac3c77f798103719b30.jpg);
+
+}
+
+#box4 {
+    background: url(https://i.pinimg.com/736x/cb/bb/91/cbbb9114444b673ce93023e1543798af.jpg);
+
+}
+
+#box5 {
+    background: url(https://i.pinimg.com/736x/8e/8d/36/8e8d364370e896d0989366f89bff17f4.jpg);
+
+
+}
+
+#main div {
+    background-size: cover;
+    background-position: center;
+    height: 80%;
+    /* width: 150px; */
+    flex-grow: 1;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+#main div:hover {
+    flex-grow: 5;
+}
